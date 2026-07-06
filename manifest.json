@@ -1,12 +1,12 @@
 {
-	"id": "dark-pdf-plugin",
-	"name": "Dark PDF Plugin",
+	"id": "dark-pdf",
+	"name": "Dark PDF",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
 	"description": "Convierte PDFs a modo oscuro automáticamente.",
 	"author": "Marcelo Mastroiani",
 	"authorUrl": "https://github.com/MarceloMastroiani",
 	"fundingUrl": "https://github.com/MarceloMastroiani",
-	"isDesktopOnly": false,
+	"isDesktopOnly": true,
 	"main": "main.js"
 }
